@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # NgrxStore
 
 This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.0.
@@ -57,3 +58,20 @@ Angular CLI does not come with an end-to-end testing framework by default. You c
 ## Additional Resources
 
 For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+=======
+## Angular Learning Repository
+
+This repository is created for learning Angular.
+
+- To start learning Angular, you should have a basic understanding of JavaScript and TypeScript. Since Angular is heavily based on TypeScript, having prior knowledge of it is important before diving into Angular concepts.
+
+## Prerequisites
+Before starting, make sure you have the following installed on your system:
+- Node.js (stable version)
+- VS Code or Vim
+- Angular CLI
+
+## Getting Started
+You can begin by cloning this repository and then go through the lessons one by one, starting from Lesson 1.
+This repository is created for learning purposes only.
+>>>>>>> origin/main
