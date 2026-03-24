@@ -10,7 +10,6 @@ import {Store} from '@ngrx/store';
 export class CounterButtons {
   constructor(private store:Store<{counter:{counter:number} }>) {}
   onIncrement() {
-
     this.store.dispatch({type:'[Counter] Increment'})
   }
   onDecrement() {
